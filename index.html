@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="styles.css">
+        <title> Alejandro Carruyo | Portafolio </title>
+    </head>
+
+    <body>
+        <header class="encabezado">
+            <div class="logo"> 
+                <span> LOGO </span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi" data-trad="sobremi"> Sobre mí </a></li>
+                    <li><a href="#estudios" data-trad="estudios"> Estudios </a></li>
+                    <li><a href="#habilidades" data-trad="habilidades"> Habilidades </a></li>
+                    <li><a href="#proyectos" data-trad="proyectos"> Proyectos </a></li>
+                    <li><a href="#contacto" data-trad="contacto"> Contacto </a></li>
+                </ul>
+            </nav>
+
+            <div class="acciones">
+            <button id="cambiar-idioma">
+                <span> EN </span>
+            </button>
+
+            <div>
+                <input type="checkbox" id="switch-tema">
+                <label for="switch-tema" class="boton-tema" arial-label="Cambiar tema">
+                    <i class="bx bxs-sun"></i>
+                    <i class="bx bxs-moon"></i>
+                </label>
+            </div>
+        </div>
+        </header>
+        
+        <main>
+            <h1>
+                <span> Alejandro Carruyo </span>
+            </h1>
+
+            <section id="sobre-mi"> 
+                <div class="texto-sobre-mi">
+                    <h2 data-trad="sobremi"> Sobre mí </h2>
+                    <p data-trad="sobremi_txt"> 
+                        Estudiante de Ciencias de la Computación en la UCV, dispuesto y apasionado en aprender cosas nuevas, sobretodo entender la estructura y lógica de cualquier sistema.
+                        Aspiro en unos años ser un licenciado en Computación, con mención en Ing. en Software y desarrollador profesional.
+                    </p>
+                </div>
+                <img src="img/IMG_Ale2.webp" alt="Ale" class="pfp">
+            </section>
+
+            <section id="estudios"> 
+                <h2 data-trad="estudios"> Estudios </h2>
+                <div class="articulos-estudios">
+                    <article class="tarjeta-estudio">
+                        <img src="img/Logo_UCV.svg.webp" alt="UCV" class="logoUCV">
+                        <h3 data-trad="ucv"> Universidad Central de Venezuela (UCV) </h3>
+                        <p class="titulo" data-trad="licenciado_compu"> Licenciado en Computación </p>
+                        <span class="estado" data-trad="estadoUCV"> 2025 - En curso </span>
+                    </article>
+                
+                    <article class="tarjeta-estudio">
+                        <img src="img/Logo_Algorithmics.png" alt="Algorith" class="logoAlgorith">
+                        <h3> Algorithmics Academy </h3>
+                        <p class="titulo" data-trad="certificado_py"> Certificado en Python </p>
+                        <span class="estado" data-trad="estadoAlgth"> 2026 - En curso </span>
+                    </article>
+                </div>
+            </section>
+        
+            <section id="habilidades">
+                <h2 data-trad="habilidades"> Habilidades </h2>
+                <div class="lista-habilidades">
+                    <ul>
+                        <li>
+                            <i class="bx bxl-c-plus-plus"></i> 
+                            C++ 
+                        </li>
+                        <li>
+                            <i class="bx bxl-python"></i> 
+                            Python 
+                        </li>
+                        <li> 
+                            <i class="bx bxl-html5"></i>
+                            HTML 
+                        </li>
+                        <li> 
+                            <i class="bx bxl-css3"></i>
+                            CSS 
+                        </li>
+                        <li> 
+                            <i class="bx bxl-javascript"></i>
+                            JavaScript 
+                        </li>
+                        <li data-trad="tagAprendiendo"> 
+                            <i class="bx bx-book-add"></i>
+                            Aprendiendo más habilidades... 
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        
+
+            <section id="proyectos">
+                <h2 data-trad="proyectos"> Proyectos </h2>
+                <div class="contenedor-proyectos"> 
+                    <article class="tarjeta-proyecto">
+                        <div class="titulo-proyecto">
+                            <h3 data-trad="titulo_prox"> Proximamente... </h3>
+                        </div>
+                        <p data-trad="proyectosProx_txt"> 
+                            ¡Tu pana Alejandro está trabajando en más proyectos! Dame tiempo, poco a poco iré publicando más proyectos en esta sección que seguramente
+                            te impresionaran y te llamaran la atención. Gracias por tu paciencia y atención :D
+                        </p>
+
+                        <div class="tags-proyecto"> 
+                            <span data-trad="tag_desarrollando"> Desarrollando más proyectos </span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <div class="titulo-proyecto">
+                            <h3 data-trad="titulo_proyecto1"> Portafolio Web Personal </h3>
+                        </div>
+                        <p data-trad="proyecto1_txt">
+                            ¡En este momento estás viendo mi primer proyecto personal! Fue el motor principal para sumergirme y entender de verdad la estructura de HTML5, 
+                            los estilos modernos con CSS, y el encargado de la magia de cualquier web con JavaScript.
+                        </p>
+
+                        <div class="tags-proyecto">
+                            <span> HTML5 </span>
+                            <span> CSS </span>
+                            <span> JavaScript </span>
+                        </div>
+
+                        <div class="enlaces-proyecto">
+                            <!-- Usar <a href="[link del portafolio .vercel.app]" target="_blank" class="boton-proyecto" -->
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contacto"> 
+                <h2 data-trad="contacto"> Contacto </h2>
+                <p data-trad="contacto_txt"> ¿Tienes un proyecto en mente? ¡Hablemos! Y totalmente abierto a colaborar en proyectos. </p>
+                <div class="contenedor-redes">
+
+                    <div class="tarjeta-redes">
+                        <a href="linkWSP" target="_blank" rel="noopener noreferrer" class="link"> 
+                        <i class="bx bxl-whatsapp"></i>
+                        <h3> WhatsApp</h3>
+                        <p data-trad="escribeme"> Escribeme </p>
+                        </a>
+                    </div>
+
+                    <div class="tarjeta-redes">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ccae2709@gmail.com" target="_blank" rel="noopener noreferrer" class="link"> 
+                        <i class="bx bxl-gmail"></i>
+                        <h3 data-trad="correo"> Correo </h3>
+                        <p data-trad="correo_txt"> Enviar correo </p>
+                        </a>
+                    </div>
+
+                    <div class="tarjeta-redes">
+                        <a href="https://github.com/iAlex27" target="_blank" rel="noopener noreferrer" class="link"> 
+                            <i class="bx bxl-github"> </i>
+                            <h3> GitHub </h3>
+                            <p> @iAlex27 </p>
+                        </a>
+                    </div>
+                    
+                        <div class="tarjeta-redes">
+                        <a href="https://www.linkedin.com/in/alejandro-carruyo-5505a644b/" target="_blank" rel="noopener noreferrer" class="link"> 
+                        <i class="bx bxl-linkedin"> </i>
+                        <h3> Linkedin </h3>
+                        <p data-trad="verPerfil"> Ver Perfil </p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer data-trad="footer">
+            <p> ©2026 - Desarrollado por Alejandro Carruyo </p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
