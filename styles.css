@@ -51,6 +51,11 @@ body {
     color: var(--color-acento);
 }
 
+.logoAle {
+    width: 60px;
+    height: 60px;
+}
+
 .acciones {
     display: flex;
     justify-content: space-between;
